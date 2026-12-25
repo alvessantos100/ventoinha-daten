@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+.pytest_cache/
+node_modules/
+dist/
+release/
+*.log
+.env
+.env.*
+*.aml
+*.dsl
+*.pem
+*.key
+.DS_Store

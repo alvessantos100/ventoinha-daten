@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Ventoinha Daten
+Comment=Consultar rotação e temperatura e escolher o perfil do Fn+F5
+Exec=/usr/local/bin/ventoinha-daten
+Icon=/usr/local/share/ventoinha-daten/ventoinha-daten.svg
+Terminal=false
+Categories=System;
+Keywords=ventilador;cooler;fan;temperatura;silencioso;forte;boost;Daten;
+StartupNotify=false

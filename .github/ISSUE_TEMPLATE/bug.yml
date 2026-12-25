@@ -1,0 +1,36 @@
+name: Relatar um problema
+description: Falha na janela, no painel, na instalação ou na restauração de perfil.
+title: "[Falha] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Para problemas de segurança use [o canal privado](https://github.com/alvessantos100/ventoinha-daten/security/advisories/new).
+        Oculte nomes de usuário, números de série e caminhos pessoais. Não envie tabelas ACPI ou imagens da BIOS.
+  - type: input
+    id: version
+    attributes:
+      label: Versão do aplicativo
+      placeholder: v1.0.0
+    validations:
+      required: true
+  - type: textarea
+    id: system
+    attributes:
+      label: Ambiente
+      description: Modelo, placa, versão da BIOS, kernel, distribuição e ambiente gráfico.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Como reproduzir
+      description: O que você fez, o resultado esperado e o que aconteceu.
+    validations:
+      required: true
+  - type: textarea
+    id: message
+    attributes:
+      label: Mensagem de erro
+      description: Inclua apenas o trecho relevante e remova dados pessoais.
+      render: text

@@ -1,0 +1,27 @@
+[Unit]
+Description=Ventoinha Daten — salvar antes de suspender e restaurar ao retomar
+After=sys-kernel-debug.mount daten-ventoinha.service
+Before=sleep.target
+StopWhenUnneeded=yes
+ConditionPathExists=/sys/kernel/debug/acpi/acpidbg
+ConditionPathExists=/sys/bus/acpi/devices/INOU0000:00
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/local/sbin/daten-ventoinha memorizar
+ExecStop=/usr/local/sbin/daten-ventoinha restaurar
+StateDirectory=daten-ventoinha
+StateDirectoryMode=0755
+TimeoutStartSec=10s
+TimeoutStopSec=15s
+NoNewPrivileges=yes
+ProtectHome=yes
+ProtectSystem=strict
+PrivateTmp=yes
+PrivateNetwork=yes
+CapabilityBoundingSet=
+RestrictSUIDSGID=yes
+
+[Install]
+WantedBy=sleep.target

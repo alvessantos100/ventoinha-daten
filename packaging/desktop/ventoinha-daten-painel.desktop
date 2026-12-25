@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Ventoinha Daten no painel
+Comment=Mostrar o controle da ventoinha ao entrar no Xubuntu
+Exec=/usr/local/bin/ventoinha-daten --bandeja
+TryExec=/usr/local/bin/ventoinha-daten
+Icon=/usr/local/share/ventoinha-daten/ventoinha-daten.svg
+OnlyShowIn=XFCE;
+StartupNotify=false
+Terminal=false
+Hidden=false

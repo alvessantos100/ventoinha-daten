@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.png binary
+web/src/ui/*.tsx linguist-vendored
+web/package-lock.json linguist-generated

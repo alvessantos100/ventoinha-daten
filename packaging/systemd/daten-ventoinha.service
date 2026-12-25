@@ -1,0 +1,26 @@
+[Unit]
+Description=Ventoinha Daten — restaurar ao ligar e salvar ao desligar
+After=sys-kernel-debug.mount
+ConditionPathExists=/sys/kernel/debug/acpi/acpidbg
+ConditionPathExists=/sys/bus/acpi/devices/INOU0000:00
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/local/sbin/daten-ventoinha restaurar
+ExecStop=/usr/local/sbin/daten-ventoinha memorizar
+StateDirectory=daten-ventoinha
+StateDirectoryMode=0755
+TimeoutStartSec=15s
+TimeoutStopSec=10s
+NoNewPrivileges=yes
+ProtectHome=yes
+ProtectSystem=strict
+PrivateTmp=yes
+PrivateNetwork=yes
+CapabilityBoundingSet=
+RestrictSUIDSGID=yes
+
+[Install]
+WantedBy=multi-user.target
+Also=daten-ventoinha-sono.service
